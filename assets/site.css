@@ -25,7 +25,7 @@ header{position:sticky;top:0;z-index:5;background:rgba(10,12,16,.78);backdrop-fi
 nav{display:flex;align-items:center;gap:32px;max-width:1180px;margin:0 auto;padding:14px max(6vw,20px)}
 @media(min-width:1310px){nav{padding-inline:0}}
 .logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:600;font-size:17px;margin-right:auto;letter-spacing:-.02em}
-.logo svg{width:26px;height:26px;flex:none}
+.logo svg{width:32px;height:32px;flex:none;overflow:visible}
 .nl{display:flex;gap:28px;font-size:15px;color:var(--mute)}.nl a{text-decoration:none;padding-block:10px}.nl a:hover{color:var(--ink)}
 nav .btn{min-height:42px;padding:0 16px;font-size:15px}
 @media(max-width:860px){.nl{display:none}}
